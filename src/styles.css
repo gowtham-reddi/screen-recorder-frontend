@@ -1,0 +1,14 @@
+:root { font-family: system-ui, Arial; }
+button { padding: .6rem 1rem; border-radius: .6rem; border: 1px solid #ddd; cursor: pointer; }
+button:disabled { opacity: .5; cursor: not-allowed; }
+.container { max-width: 900px; margin: 2rem auto; padding: 1rem; }
+.row { display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; }
+.card { border: 1px solid #eee; border-radius: 12px; padding: 1rem; box-shadow: 0 2px 10px #0000000d; }
+.timer { font-variant-numeric: tabular-nums; font-size: 1.4rem; }
+video { max-width: 100%; border-radius: 12px; }
+ul { list-style: none; padding: 0; }
+li { padding: .5rem 0; border-bottom: 1px solid #f0f0f0; }
+.small { color: #666; font-size: .9rem; }
+.input { padding: .5rem .75rem; border: 1px solid #ddd; border-radius: 8px; width: 100%; max-width: 360px; }
+
+@import "tailwindcss";
